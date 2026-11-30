@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://farcrowx.github.io/tyagi-dental-clinic
+Sitemap: https://farcrowx.github.io/tyagi-dental-clinic/sitemap.xml

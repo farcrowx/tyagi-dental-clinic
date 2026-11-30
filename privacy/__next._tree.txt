@@ -1,0 +1,8 @@
+:HL["/tyagi-dental-clinic/_next/static/chunks/3d2bdrd5_7bn8.css","style"]
+:HL["/tyagi-dental-clinic/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tyagi-dental-clinic/_next/static/media/13b33f934275930a-s.p.0c0g8ifvh7k7-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tyagi-dental-clinic/_next/static/media/2a4d8145d53af816-s.p.0t285orp4l5or.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tyagi-dental-clinic/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":64,"c":"$Q2"}]]
+0:{"b":"vMOWZxZAew7i9jJuGrdY5","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
