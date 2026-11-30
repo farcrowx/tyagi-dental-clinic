@@ -1,4 +1,4 @@
 :HL["/tyagi-dental-clinic/_next/static/chunks/2ej4knna0zx37.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"49QDulGDTHBmn_i6F34Gk","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
+0:{"b":"DJXx6o4Q0TWTd1UHe6f71","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
